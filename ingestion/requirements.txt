@@ -1,0 +1,3 @@
+paho-mqtt
+h5py
+numpy

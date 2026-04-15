@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# HDF5 data files (never commit raw data)
+*.h5
+*.hdf5
+
+# TLS certs/keys (CRITICAL — never commit secrets)
+certs/
+*.pem
+*.key
+*.crt
+*.csr
+
+# Docker
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Mosquitto runtime data
+mosquitto/data/
+mosquitto/log/
